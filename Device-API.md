@@ -172,8 +172,8 @@ _Ответ_: `[{"dev_brightness":7},{"dev_brtscale":20},{"dev_lcurve":2}]`
 | **Назначение**          | Конфигурация параметров LED ленты/матрицы на основе адресных светодиодов                        |
 | **Запрос / MQTT Topic** | WS/HTTP: `{"action":"display_ws2812"}`  <br>MQTT:   `~/get/display/ws2812`, `~/set/display/ws2812` |
 | **Параметры  запроса**  | get: `null` <br> set: `"data": { <параметры настроки матрицы> } `                               |
-| **Ответ**               | set: WS/MQTT/HTTP: пустой ответ, либо кадр для WebUI<br> get: `[{"mx_gpio":25,"CLmt":2500,"width":16,"height":16,"snake":true,"vflip":false,"vertical":false,"hflip":false,"wcnt":1,"hcnt":2,"tsnake":false,"tvflip":false,"tvertical":false,"thflip":false}]`          |
-| **Примечание**          | подробнее на странице [Настройка LED](./Настройка-LED-дисплея#ws2812-API)                       |
+| **Ответ**               | set: пустой ответ, либо кадр для WebUI<br> get: сериализованный объект текущей конфигурации матрицы |
+| **Примечание**          | подробнее на странице [Настройка LED](Настройка-LED-дисплея#ws2812-API)                       |
 
 <br>
 
