@@ -122,5 +122,41 @@
  - `colordpth` параметр [Color Depth](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/blob/master/doc/memcalc.md)
  
 
+### Конфигурационный файл
+Парметры настройки ленты и ХАБ75 хранятся в контроллере в файле display.json в корневом каталоге. Файл можно скачать/залить в контроллер через ftp или скачать по ссылке `http://myesp/display.json`
 
+Структура файла представлена ниже
 
+```
+{
+  "dtype": 0,
+  "hub75": {
+    "width": 64, "height": 32,
+    "R1": 13,"G1": 23,"B1": 12,
+  	"R2": 14,"G2": 22,"B2": 27,
+    "A": 26, "B": 18, "C": 25, "D": 5, "E": -1,
+    "CLK": 33, "OE": 32, "LAT": 17,
+    "driver": 0,
+    "clkrate": 15000000,
+    "latblank": 2,
+    "clkphase": true,
+    "minrr": 60,
+    "colordpth": 6
+  },
+  "ws2812": {
+    "mx_gpio": 4,
+    "CLmt": 2000,
+    "width": 16, "height": 16,
+    "snake": true,
+    "vflip": false,
+    "vertical": false,
+    "hflip": false,
+    "wcnt": 1,
+    "hcnt": 1,
+    "tsnake": false,
+    "tvflip": false,
+    "tvertical": false,
+    "thflip": false
+  }
+}
+```
