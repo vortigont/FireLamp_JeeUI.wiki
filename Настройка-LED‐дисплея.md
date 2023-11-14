@@ -17,7 +17,7 @@
  
 ![image](https://github.com/vortigont/FireLamp_JeeUI/assets/25991192/3689ad56-5a02-41ab-be9b-28c15091d36c)
 
-### Параметры настройки адресных матриц:
+### Параметры настройки адресных матриц ws2812
 Вместо "угла подключения" и "направления" ленты используется другая схема настройки: вертикальная/горизонтальная последовательность и отражения
 
 #### топология ленты
@@ -32,8 +32,73 @@
 
 флаги каскада соответствуют по смыслу таковым же для настроек одной матрицы
 
+#### **ws2812 API**
+Конфигурацию и топологию ленты можно задать через [API](./Device-API#Активности-конфигурации-LED-ленты-/-HUB75). Ожидаемый джейсон объект с параметрами имеет следующую структуру
+```
+{
+  "pkg": "post",
+  "action": "display_ws2812",
+  "data": {
+    "dtype": 0,
+    "mx_gpio": 25,
+    "CLmt": 2500,
+    "width": 16,
+    "height": 16,
+    "snake": true,
+    "vflip": false,
+    "vertical": false,
+    "hflip": false,
+    "wcnt": 1,
+    "hcnt": 2,
+    "tsnake": false,
+    "tvflip": false,
+    "tvertical": false,
+    "thflip": false
+  }
+}
+```
+
+где:
+ - `dtype` - тип используемого дисплея: `0` - дисплей на основе **ws2812**, `1` - дисплей на основе **HUB75**
+
 
 ### RGB-панели **HUB75**
-Поддержка носит экспериментальный характер, опции настройки из WebUI недоступны. Используется старическая настройка на панель размером 64x32, пины подключения необходимо задать в файле `/include/hub75.h` перед сборкой проекта.
+Конфигурацию и параметры HUB75 панели можно задать через [API](./Device-API#Активности-конфигурации-LED-ленты-/-HUB75).
+Параметры конфигурации основываются на функционале библиотеки [ESP32-HUB75-MatrixPanel-DMA](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA). Настоятельно рекоммендуется ознакомиться с документацией на библиотеку и о назначении конфигурационных опций.
+Ожидаемый джейсон объект с параметрами имеет следующую структуру:
+
+```
+{
+  "pkg": "post",
+  "action": "display_hub75",
+  "data": {
+    "dtype": 1,
+    "width": 64,"height": 32,
+    "R1": 25,"G1": 25,"B1": 25,
+    "R2": 25,"G2": 25,"B2": 25,
+    "A": 25,"B": 25,"C": 25,"D": 25,"E": 25,
+    "CLK": 25,"OE": 25,"LAT": 25,
+    "driver": 0,
+    "clkrate": 15000000,
+    "latblank": 2,
+    "clkphase": true,
+    "minrr": 60,
+    "colordpth": 6
+  }
+}
+```
+
+где:
+ - `dtype` - тип используемого дисплея: `0` - дисплей на основе **ws2812**, `1` - дисплей на основе **HUB75**
+ - `width`, `heigh` - размер панели
+ - `R1`-`B2`, `A`-`E`, `CLK`, `OE`, `LAT` - gpio соответствующих выводов HUB75
+ - `driver` - тип используемого чип-драйвера в панели, значение типа "integer" из enum [enum shift_driver](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/blob/8e6c69716c69d8f34709b6aa1c54ab7a26f2ae78/src/ESP32-HUB75-MatrixPanel-I2S-DMA.h#L239)
+ - `clkrate` - частота clock, значение типа "integer" из [enum clk_speed](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/blob/8e6c69716c69d8f34709b6aa1c54ab7a26f2ae78/src/ESP32-HUB75-MatrixPanel-I2S-DMA.h#L253C2-L253C17)
+ - `latblank` - параметр [Latch blanking](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/tree/master#latch-blanking)
+ - `clkphase` - параметр [I2S clock phase](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/blob/8e6c69716c69d8f34709b6aa1c54ab7a26f2ae78/src/ESP32-HUB75-MatrixPanel-I2S-DMA.h#L292)
+ - `minrr` - параметр [min_refresh_rate](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/blob/8e6c69716c69d8f34709b6aa1c54ab7a26f2ae78/src/ESP32-HUB75-MatrixPanel-I2S-DMA.h#L309)
+ - `colordpth` параметр [Color Depth](https://github.com/mrfaptastic/ESP32-HUB75-MatrixPanel-DMA/blob/master/doc/memcalc.md)
+ 
+
 
 
