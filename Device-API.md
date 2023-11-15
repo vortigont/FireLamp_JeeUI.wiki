@@ -185,7 +185,7 @@ _Ответ_: `[{"dev_brightness":7},{"dev_brtscale":20},{"dev_lcurve":2}]`
 | **Запрос / MQTT Topic** | WS/HTTP: `{"action":"display_hub75", "data":{}}`  <br>MQTT:   `~/get/display/hub75`, `~/set/display/hub75` |
 | **Параметры  запроса**  | get: `null` <br> set: `"data": { <параметры настроки матрицы> } `                               |
 | **Ответ**               | set: WS/MQTT/HTTP: пустой ответ, либо кадр для WebUI<br> get: `[]`                              |
-| **Примечание**          | подробнее на странице [Настройка LED](./Настройка-LED-дисплея#hub75-API)                        |
+| **Примечание**          | подробнее на странице [Настройка LED](Настройка-LED-дисплея#HUB75-API)                          |
 
 <br>
 
@@ -235,4 +235,7 @@ _Ответ_: `[{"dev_brightness":7},{"dev_brtscale":20},{"dev_lcurve":2}]`
 
 
 
-
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
