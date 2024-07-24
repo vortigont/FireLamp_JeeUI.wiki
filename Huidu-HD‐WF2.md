@@ -1,8 +1,8 @@
 Плата для HUB75 панелей на основе чипа **ESP32-S3**
 
-![Huidu HD-WF2](https://private-user-images.githubusercontent.com/81171228/264651663-43d7ff36-2446-478e-986e-dfa8e44e5c6c.png)
+![Huidu HD-WF2](https://github.com/user-attachments/assets/9598e253-491d-4c3e-ac11-dd3706ad1d80)
 
-Обсуждение, распиновка и пр. можно найти в [https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA/issues/433](этой) теме.
+Обсуждение, распиновка и пр. можно найти в теме либы [ESP32-HUB75-MatrixPanel-DMA](https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA/issues/433).
 
 ## Распиновка
 
