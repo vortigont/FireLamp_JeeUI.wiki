@@ -48,3 +48,8 @@ _Type-c_ порт подключается к компу/ноутбуку/USB х
 
 ## Конфигурация
 готовые конфиги для платы можно взять в проекте в папке [/profiles/hu-wf2](https://github.com/vortigont/FireLamp_JeeUI/tree/master/profiles/hu-wf2). Подложите файлы либо в каталог `/data/` перед прошивкой файловой системы либо залейте через FTP после прошивки и подключения к WiFi сети.
+
+
+[ESP32-S3 Datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf)
+
+[ESP32-S3: Strapping pins undocumented pull-up resistors](https://github.com/espressif/esp-idf/issues/9731)
