@@ -1,1 +1,0 @@
-![](file:///C:/Users/DENIS/Desktop/Схема%20есп32%20s3.pdf)
