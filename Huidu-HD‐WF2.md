@@ -1,4 +1,4 @@
-Плата для HUB75 панелей на основе чипа **ESP32-S3**
+Плата [Huidu HD-WF2](https://www.hdwell.com/Product/index46.html) для HUB75 панелей на основе чипа **ESP32-S3**
 
 ![Huidu HD-WF2](https://github.com/user-attachments/assets/9598e253-491d-4c3e-ac11-dd3706ad1d80)
 
