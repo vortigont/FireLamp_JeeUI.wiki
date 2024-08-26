@@ -2,7 +2,7 @@
 
 ![Huidu HD-WF2](https://github.com/user-attachments/assets/9598e253-491d-4c3e-ac11-dd3706ad1d80)
 
-Обсуждение, распиновка и пр. можно найти в теме либы [ESP32-HUB75-MatrixPanel-DMA](https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA/issues/433).
+Дополнительно обсуждение, распиновка и пр. можно найти в теме либы [ESP32-HUB75-MatrixPanel-DMA](https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA/discussions/667).
 
 ## Распиновка
 
@@ -39,17 +39,23 @@
 #define WF2_USB_DP_PIN 20
 ```
 
-Четыре пятки под батарейкой возле кварца это `gnd`, `Vcc`, `gpio46`, `gpio45` 
+Четыре открытые пятки на плате под батарейкой возле кварца это `gnd`, `Vcc`, `gpio46`, `gpio45` 
 
 
 ## Прошивка
 Прошить плату довольно просто через `USB-A to type-c` кабель, обычно такой используется для зарядки телефонов.
-_Type-c_ порт подключается к компу/ноутбуку/USB хабу, _USB-A_ порт подключается к плате. В режим прошивки плата загоняется путём замыкания двух дырок на плате под чипом esp перед подачей питания. Либо можно просто поймать удачный момент воткнув в плату кабель и тут же запустив команду прошивки. Плата включает режим усб на 1 секунду, потом усб пропадает, придется изловчиться что бы поймать этот момент.
+_Type-c_ порт подключается к компу/ноутбуку/USB хабу, _USB-A_ порт подключается к плате. В режим прошивки плата загоняется путём замыкания двух дырок на плате под чипом esp перед подачей питания. Либо можно просто поймать удачный момент воткнув в плату кабель и тут же запустив команду прошивки. Плата включает режим usb на 1 секунду, потом usb пропадает, придется изловчиться что бы поймать этот момент.
 
 ## Конфигурация
-готовые конфиги для платы можно взять в проекте в папке [/profiles/hu-wf2](https://github.com/vortigont/FireLamp_JeeUI/tree/master/profiles/hu-wf2). Подложите файлы либо в каталог `/data/` перед прошивкой файловой системы либо залейте через FTP после прошивки и подключения к WiFi сети.
+готовые конфиги для платы можно взять в проекте в папке [/profiles/hu-wf2](https://github.com/vortigont/FireLamp_JeeUI/tree/master/profiles/hu-wf2). Подложите файлы либо в каталог `/data/` перед прошивкой файловой системы либо залейте через FTP после прошивки платы и подключения к WiFi сети.
+Образы прошивки доступные через [веб-прошивальщик](https://vortigont.github.io/ESPWebFlasher/FireLamp/) уже содержат преднастроеный профиль для панели 64x32.
 
+
+## Дополнительно
+
+Профиль платы для PlatformIO - [huidu_hd.json](https://github.com/vortigont/FireLamp_JeeUI/blob/master/boards/huidu_hd.json)
 
 [ESP32-S3 Datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf)
 
 [ESP32-S3: Strapping pins undocumented pull-up resistors](https://github.com/espressif/esp-idf/issues/9731)
+

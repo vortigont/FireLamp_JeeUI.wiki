@@ -2,10 +2,12 @@ Welcome to the FireLamp_JeeUI wiki!
 
 # Содержание
 
-Обсуждение и поддержка данной прошивки идет [на форуме](https://community.alexgyver.ru/threads/wifi-lampa-budilnik-obsuzhdenie-proshivki-firelamp_embui.7257/)
+Общение пользователей данного проекта идет в Telegram паблике  - [LampDevs](https://t.me/LampDevs) или в группе [ВКонтекте](https://vk.com/club226065124).
 
+
+- [[С-чего-начать]]
 - [[Назначение-выводов]]
-- [[Сборка и прошивка проекта]]
+- [[Сборка-и-прошивка-проекта]]
 - [[Настройка-LED-дисплея]]
 - [[Управление]]
 - [[Device-API]]
