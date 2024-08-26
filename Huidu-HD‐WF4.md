@@ -1,3 +1,4 @@
+Плата [Huidu HD-WF4](https://www.hdwell.com/Product/index46.html) для HUB75 панелей на основе чипа **ESP32-S3**
 
 ![Снимок экрана (232)](https://github.com/user-attachments/assets/a34c5b05-213a-48b3-9bfc-74ad677a6d1f)
 
@@ -19,4 +20,4 @@ R1-2, B1-10, G1-6, R2-3, B2-11, G2-7, A-39, B-38, C-37, D-36, E-21, CLK-34, LAT-
 ### Гнездо подключения хаб панели **Х4**
 R1-4, B1-12, G1-8, R2-5, B2-13, G2-9, A-39, B-38, C-37, D-36, E-21, CLK-34, LAT-33, OE-35, MOSFET-14 LEVEL-1.
 
-Подробнее на странице [[Huidu-HD-WF2]]
+Подробнее на странице [[Huidu-HD%E2%80%90WF2]]
