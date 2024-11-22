@@ -1,0 +1,1 @@
+![](C:\Users\DENIS\Pictures\скрины)
