@@ -1,1 +1,1 @@
-![](C:\Users\DENIS\Pictures\скрины)
+![](C:\Users\DENIS\Pictures\скрины)![](C:\Users\DENIS\Pictures\скрины)
