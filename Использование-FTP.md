@@ -2,3 +2,5 @@
 Включить FTP
 ![Снимок экрана (272)](https://github.com/user-attachments/assets/dce785e1-28db-4fd5-9cb6-5e82173ffa02)
 Использовать программу например WinSCP. Выбрать FTP.
+![Снимок экрана (273)](https://github.com/user-attachments/assets/d923fb4a-bad5-477f-9ef2-fe3f81d8a98d)
+Вбить адрес панели ,имя пользователя ftp ,пароль ftp, нажать "Войти"
