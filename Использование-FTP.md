@@ -1,0 +1,1 @@
+![Включить FTP](C:\Users\DENIS\Pictures\скрины)
