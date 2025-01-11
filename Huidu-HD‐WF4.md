@@ -52,8 +52,8 @@
 
 //#define WF4_P1_PIN      UART
 #define WF4_P2_DATA_PIN     0           // GPIO0 boot
-#define WF4_P5_DATA_PIN     16          // temerature
-//#define WF4_P7_PIN      VCC/GND
+#define WF4_P5_DATA_PIN     16          // temperature
+#define WF4_P7_DATA_PIN     1           // VCC ADC
 #define WF4_P11_DATA_PIN    15          // IR
 #define WF4_P12_DATA1_PIN   47
 #define WF4_P12_DATA2_PIN   18
