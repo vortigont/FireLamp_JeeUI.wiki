@@ -5,7 +5,7 @@
 ## Прошивка ESPEasy
 Скачиваем архив с прошивками со [страницы](https://github.com/letscontrolit/ESPEasy/releases) проекта под свой контроллер.
 Возмём к примеру народную ESP32 с 4Мб флеш памяти - нам понадобится архив `ESPEasy_mega_20241222_ESP32_binaries.zip`.
-Извлекаем из архива один файл `ESPEasy_mega_20241222_ESP32_binaries.zip` и прошиваем в контроллер любым доступным способом.
+Извлекаем из архива один файл `ESP_Easy_mega_20241222_climate_ESP32_4M316k.factory.bin` и прошиваем в контроллер любым доступным способом.
 Подробнее о способах прошивки читаем в [документации](https://espeasy.readthedocs.io/en/latest/Reference/Flashing.html).
 
 ## Базовая настройка ESPEasy
