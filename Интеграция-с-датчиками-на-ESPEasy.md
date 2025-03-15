@@ -59,8 +59,10 @@
 
 Пример конфигурации:
 <details>
- <summary>ESP32</summary>
+ <summary>Controller</summary>
+
 ![image](https://github.com/user-attachments/assets/c7be3484-2e51-453e-884f-61b9814e81fd)
+
 </details>
 
 
