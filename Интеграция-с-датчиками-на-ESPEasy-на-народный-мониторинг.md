@@ -3,5 +3,7 @@
 В Controller Publish вписываем get?ID=%mac%&%valname%=%value%
 <img width="2560" height="1440" alt="Снимок экрана (193)" src="https://github.com/user-attachments/assets/91c11a61-9b90-43bd-9afe-38a4f034b44e" />
 В созданом Вами Devices датчика ,в Interval: также вписываем 300 сек.(5 минутный интервал)
-<img width="2560" height="1440" alt="Снимок экрана (194)" src="https://github.com/user-attachments/assets/f3a0c4d6-62e9-4d5d-b6ba-8ce6f3f4c987" />
+Не забываем ставить галки в Send to Controller
+<img width="2560" height="1440" alt="Снимок экрана (194)" src="https://github.com/user-attachments/assets/8742d3ef-5ea2-488f-9b28-3b6799a0558a" />
+
 
