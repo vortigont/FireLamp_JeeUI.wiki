@@ -7,3 +7,4 @@
 <img width="2560" height="1440" alt="Снимок экрана (194)" src="https://github.com/user-attachments/assets/8742d3ef-5ea2-488f-9b28-3b6799a0558a" />
 
 
+<img width="871" height="1323" alt="Снимок экрана (193)" src="https://github.com/user-attachments/assets/320ff064-f821-4ad9-adda-00e751bf96aa" />
