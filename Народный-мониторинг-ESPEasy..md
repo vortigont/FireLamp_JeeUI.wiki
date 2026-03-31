@@ -4,7 +4,8 @@
 <img width="871" height="1323" alt="Снимок экрана (193)" src="https://github.com/user-attachments/assets/320ff064-f821-4ad9-adda-00e751bf96aa" />
 В созданом Вами Devices датчика ,в Interval: также вписываем 300 сек.(5 минутный интервал)
 Не забываем ставить галки в Send to Controller
-<img width="2560" height="1440" alt="Снимок экрана (194)" src="https://github.com/user-attachments/assets/8742d3ef-5ea2-488f-9b28-3b6799a0558a" />
+<img width="1030" height="1299" alt="Снимок экрана (194)" src="https://github.com/user-attachments/assets/feb8edae-9e55-4989-b8c6-74fd5d17f58d" />
+
 
 
 
